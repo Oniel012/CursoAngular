@@ -1,0 +1,11 @@
+<p>Que te cuentas perro</p>
+<h3>desde el componenete hijo</h3>
+@for (item of data(); track $index) {
+    <h4>{{item}}</h4>
+}
+
+<div style="align-items: center; border: 1px solid black;">
+    <h3>Accion que emite mensaje al padre</h3>
+    <br>
+    <button (click)="sendMsg()" type="button">Enviar al padre</button>
+</div>
